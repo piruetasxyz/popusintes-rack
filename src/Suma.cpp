@@ -209,7 +209,7 @@ struct SumaModuloWidget : ModuleWidget
 
         menu->addChild(new MenuSeparator);
         menu->addChild(createIndexPtrSubmenuItem("curva de las perillas",
-                                                 {"lin (B100k)", "exp (A100k, como la placa)"},
+                                                 {"lin (B100k)", "exp (A100k)"},
                                                  &modulo->curva));
     }
 };
